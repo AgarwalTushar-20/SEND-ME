@@ -14,7 +14,7 @@ export default function Footer() {
         {/* Social Links */}
         <div className="flex items-center space-x-6">
           <a
-            href="https://github.com/ThePlator/NPMChat"
+            href="https://github.com/AgarwalTushar-20/SEND-ME.git"
             className="flex items-center space-x-2 font-semibold text-black hover:text-purple-400 border-2 border-black px-3 py-1 rounded-sm brutal-shadow"
           >
             <Github className="w-4 h-4" />

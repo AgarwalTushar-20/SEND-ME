@@ -24,7 +24,7 @@ export default function CodeSnippetSection() {
         </p>
 
         <a
-          href="https://github.com/ThePlator/NPMChat"
+          href="https://github.com/AgarwalTushar-20/SEND-ME.git"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-block hover:scale-110 hover:-rotate-3 hover:translate-y-[-4px] transition-all duration-500 transform-gpu group"

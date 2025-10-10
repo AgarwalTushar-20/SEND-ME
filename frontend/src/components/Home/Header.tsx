@@ -11,7 +11,7 @@ export default function Header() {
   const [stars, setStars] = useState<number | null>(null)
 
   useEffect(() => {
-    fetch("https://api.github.com/repos/ThePlator/NPMChat")
+    fetch("https://api.github.com/repos/AgarwalTushar-20/SEND-ME")
       .then((res) => res.json())
       .then((data) => setStars(data.stargazers_count))
       .catch((err) => console.error("Failed to fetch stars", err))
@@ -55,7 +55,7 @@ export default function Header() {
             Docs
           </a>
           <a
-            href="https://github.com/ThePlator/NPMChat"
+            href="https://github.com/AgarwalTushar-20/SEND-ME.git"
             className="font-semibold text-primary hover:text-purple-400 transition-colors"
           >
             GitHub
@@ -74,7 +74,7 @@ export default function Header() {
           <Tooltip>
             <TooltipTrigger>
               <a
-                href="https://github.com/ThePlator/NPMChat"
+                href="https://github.com/AgarwalTushar-20/SEND-ME.git"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -186,7 +186,7 @@ export default function Header() {
             </a>
 
             <a
-              href="https://github.com/ThePlator/NPMChat"
+              href="https://github.com/AgarwalTushar-20/SEND-ME.git"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center space-x-3 p-3 border-2 border-foreground rounded-sm hover:bg-muted transition-colors group"

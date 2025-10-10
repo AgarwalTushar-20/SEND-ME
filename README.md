@@ -77,7 +77,7 @@ Follow these steps to set up **CodeChat** on your local machine.
 | Step | Action | Command / Details |
 |------|--------|-------------------|
 | **1**| **Install Prerequisites**  | - [Node.js v18+](https://nodejs.org/) <br> - MongoDB (local or [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)) <br> - [Cloudinary Account](https://cloudinary.com/) <br> - *(Optional)* Clerk account for authentication |
-| **2** | **Clone Repository** | ```bash<br>git clone https://github.com/AgarwalTushar-20/CHAT-ME.git<br>cd TextChat<br>``` |
+| **2** | **Clone Repository** | ```bash<br>git clone https://github.com/AgarwalTushar-20/SEND-ME.git<br>cd TextChat<br>``` |
 | **3** | **Setup Backend** | ```bash<br>cd backend<br>npm install<br>``` |
 |      | **Configure Environment** | Create `.env` file in `backend/` with: <br>```env<br>MONGODB_URI=your_mongodb_connection_string<br>JWT_SECRET=your_jwt_secret<br>CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name<br>CLOUDINARY_API_KEY=your_cloudinary_api_key<br>CLOUDINARY_API_SECRET=your_cloudinary_api_secret<br>``` |
 |      | **Run Backend** | ```bash<br>npm run dev<br>``` <br>Backend runs at **[http://localhost:8080](http://localhost:8080)** |
