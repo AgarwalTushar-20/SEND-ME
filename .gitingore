@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*.log
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.production.local
+
+# System
+.DS_Store
+
+# Misc
+*.mp4
+*.zip
+*.tar
+*.gz
+*.pdf
+*.jpeg
+*.jpg
+*.png
